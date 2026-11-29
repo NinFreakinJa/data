@@ -4,6 +4,7 @@
   "Name": "Blu Ray Movie",
   "Format": "Blu-Ray",
   "ContentHash": "5CBC054DADFFEECE05539A4CABD90FBD",
+  "GlobalDiscId": "084715F0EC1AE90E8C507B49E619AE2912176FD8",
   "Titles": [
     {
       "Index": 0,
@@ -31,6 +32,12 @@
       "Duration": "0:01:58",
       "Size": 283760640,
       "DisplaySize": "270.6 MB",
+      "Item": {
+        "Title": "Main Menu",
+        "Type": "Other",
+        "Description": "backdrop",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,

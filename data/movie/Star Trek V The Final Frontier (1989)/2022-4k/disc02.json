@@ -4,6 +4,7 @@
   "Name": "Blu-ray",
   "Format": "Blu-ray",
   "ContentHash": "EEE2C07887A87F3D371E4B8A7EBCA8E8",
+  "GlobalDiscId": "8095471FA42F3E2CC15DF9A42E872DCF268126A2",
   "Titles": [
     {
       "Index": 0,
@@ -81,7 +82,7 @@
           "AudioType": "Stereo",
           "LanguageCode": "eng",
           "Language": "English",
-          "Description": "Commentary by William Shatner and Liz Shatner"
+          "Description": "Commentary by Michael \u0026 Denise Okuda, Judith \u0026 Garfield Reeves-Stevens, and Daren Dochterman"
         },
         {
           "Index": 8,
@@ -90,7 +91,7 @@
           "AudioType": "Stereo",
           "LanguageCode": "eng",
           "Language": "English",
-          "Description": "Commentary by Michael \u0026 Denise Okuda, Judith \u0026 Garfield Reeves-Stevens, and Daren Dochterman"
+          "Description": "Commentary by William Shatner and Liz Shatner"
         },
         {
           "Index": 9,

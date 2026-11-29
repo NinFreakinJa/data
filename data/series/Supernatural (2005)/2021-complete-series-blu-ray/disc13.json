@@ -4,6 +4,7 @@
   "Name": "Season 4, Disc 2",
   "Format": "Blu-Ray",
   "ContentHash": "EC0F36C80E44794E3A717CC386E16587",
+  "GlobalDiscId": "D9A8BBA97468273DCDA414FB8DE3DA7B807B9A42",
   "Titles": [
     {
       "Index": 0,
@@ -17,7 +18,7 @@
         "Title": "It\u0027s the Great Pumpkin, Sam Winchester",
         "Type": "Episode",
         "Chapters": [],
-        "Season": "3",
+        "Season": "4",
         "Episode": "7"
       },
       "Tracks": [
@@ -78,7 +79,7 @@
         "Title": "Wishful Thinking",
         "Type": "Episode",
         "Chapters": [],
-        "Season": "3",
+        "Season": "4",
         "Episode": "8"
       },
       "Tracks": [
@@ -139,7 +140,7 @@
         "Title": "I Know What You Did Last Summer",
         "Type": "Episode",
         "Chapters": [],
-        "Season": "3",
+        "Season": "4",
         "Episode": "9"
       },
       "Tracks": [
@@ -200,7 +201,7 @@
         "Title": "Heaven and Hell",
         "Type": "Episode",
         "Chapters": [],
-        "Season": "3",
+        "Season": "4",
         "Episode": "10"
       },
       "Tracks": [
@@ -261,7 +262,7 @@
         "Title": "Family Remains",
         "Type": "Episode",
         "Chapters": [],
-        "Season": "3",
+        "Season": "4",
         "Episode": "11"
       },
       "Tracks": [
@@ -322,7 +323,7 @@
         "Title": "Criss Angel Is a Douchebag",
         "Type": "Episode",
         "Chapters": [],
-        "Season": "3",
+        "Season": "4",
         "Episode": "12"
       },
       "Tracks": [
@@ -473,7 +474,7 @@
         "Title": "Deleted Scenes 2",
         "Type": "DeletedScene",
         "Chapters": [],
-        "Season": "3"
+        "Season": "4"
       },
       "Tracks": [
         {

@@ -4,6 +4,7 @@
   "Name": "Blu-ray",
   "Format": "Blu-ray",
   "ContentHash": "009E7C0EE153E331C1BE90C0D648B0BF",
+  "GlobalDiscId": "FF88BC9F7B206088C43FAC97C75C8C8FF77C81BA",
   "Titles": [
     {
       "Index": 0,
@@ -110,7 +111,8 @@
           "Type": "Audio",
           "AudioType": "Stereo",
           "LanguageCode": "eng",
-          "Language": "English"
+          "Language": "English",
+          "Description": "Commentary by director Joe Wright"
         },
         {
           "Index": 5,
@@ -384,6 +386,11 @@
       "Duration": "0:15:58",
       "Size": 674648064,
       "DisplaySize": "643.3 MB",
+      "Item": {
+        "Title": "The Stately Homes of Pride \u0026 Prejudice",
+        "Type": "Featurette",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,
@@ -522,6 +529,11 @@
       "Duration": "0:06:17",
       "Size": 389560320,
       "DisplaySize": "371.5 MB",
+      "Item": {
+        "Title": "Conversations with the Cast",
+        "Type": "Featurette",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,
@@ -730,6 +742,11 @@
       "Duration": "0:08:03",
       "Size": 341594112,
       "DisplaySize": "325.7 MB",
+      "Item": {
+        "Title": "Jane Austen, Ahead of Her Time",
+        "Type": "Featurette",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,
@@ -798,6 +815,11 @@
       "Duration": "0:06:02",
       "Size": 255584256,
       "DisplaySize": "243.7 MB",
+      "Item": {
+        "Title": "A Bennet Family Portrait",
+        "Type": "Featurette",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,
@@ -866,6 +888,11 @@
       "Duration": "0:13:08",
       "Size": 556892160,
       "DisplaySize": "531.0 MB",
+      "Item": {
+        "Title": "HBO First Look: Pride \u0026 Prejudice",
+        "Type": "Featurette",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,
@@ -934,6 +961,11 @@
       "Duration": "0:04:24",
       "Size": 186052608,
       "DisplaySize": "177.4 MB",
+      "Item": {
+        "Title": "The Politics of Dating",
+        "Type": "Featurette",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,

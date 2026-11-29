@@ -4,6 +4,7 @@
   "Name": "Star Wars: Attack of the Clones",
   "Format": "UHD",
   "ContentHash": "D2279BDB60FE3FB0E865E9458AA753B9",
+  "GlobalDiscId": "1C8487395FDA670907AA31DCFBCE6BB893375F87",
   "Titles": [
     {
       "Index": 0,
@@ -589,6 +590,12 @@
       "Duration": "0:02:04",
       "Size": 686622720,
       "DisplaySize": "654.8 MB",
+      "Item": {
+        "Title": "Main Menu",
+        "Type": "Other",
+        "Description": "backdrop",
+        "Chapters": []
+      },
       "Tracks": [
         {
           "Index": 0,
